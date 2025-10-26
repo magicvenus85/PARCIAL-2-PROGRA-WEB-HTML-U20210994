@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UrbanStyle Raccoons — Tienda</title>
+
+  <!-- Fuentes -->
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    :root{
+      --fur:#2a2a2a;     
+      --stripe:#0f0f0f;  
+      --ash:#e9e9e9;     
+      --smoke:#f5f5f5;   
+      --mint:#6cc8a3;
+      --berry:#6a5acd;
+    }
+
+
+    body{
+      font-family:"Poppins", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color:#111;
+      background:
+        repeating-linear-gradient(
+          90deg,
+          var(--smoke) 0 46px,   
+          var(--ash)   46px 92px 
+        ),
+        repeating-linear-gradient(
+          90deg,
+          transparent 0 91px,
+          var(--stripe) 91px 92px 
+        );
+      background-attachment: fixed;
+      min-height: 100dvh;
+    }
+
+    h1,h2,h3,.navbar-brand{ font-family:"Baloo 2", sans-serif; }
+
+    .brand-dot{ width:.75rem;height:.75rem;border-radius:999px;display:inline-block;margin-right:.5rem;background:var(--mint); }
+
+    .hero{
+      background: radial-gradient(1200px 300px at 10% 0%, rgba(106,90,205,.20), transparent),
+                  radial-gradient(900px 240px at 90% 20%, rgba(108,200,163,.18), transparent),
+                  #ffffff;
+      border-radius:1rem; box-shadow:0 10px 30px rgba(0,0,0,.06);
+    }
+
+    .card{ border:0; box-shadow:0 8px 20px rgba(0,0,0,.06); border-radius:1rem; background:#fff; }
+    .card img{ border-top-left-radius:1rem;border-top-right-radius:1rem; object-fit:cover; height:180px; }
+
+    .btn-berry{ background:var(--berry); border-color:var(--berry); }
+    .btn-berry:hover{ filter:brightness(.93); }
+    .btn-mint{ background:var(--mint); border-color:var(--mint); color:#073b2b; }
+    .btn-mint:hover{ filter:brightness(.93); color:#073b2b; }
+
+    footer{ background:var(--fur); color:#e5e7eb; }
+
+    /*sorpresita jaja*/
+ .cursor-gif{
+  position: fixed;
+  left: 0; 
+  top: 0;
+  width: 40px;   
+  height: 40px;
+  pointer-events: none;
+  transform: translate(-30%, -30%); 
+  z-index: 9999;
+  transition: transform 80ms linear;
+}
+.cursor-gif img{
+  width:100%;
+  height:100%;
+  object-fit: contain;
+}
+
+  </style>
+</head>
+<body>
+  <!--it is i-->
+  <header class="bg-white border-bottom">
+    <nav class="navbar navbar-expand-lg container py-3" aria-label="Navbar principal">
+      <a class="navbar-brand fw-bold" href="https://us.amazon.com/s?rh=n%3A7141123011%2Cp_4%3ARidiculous%2BRaccoon%2BShirts%2B%2526%2BRaccoon%2BClothes&ref=mh_bl_sl_s_ap_mw_7141123011">
+        <span class="brand-dot"></span>UrbanStyle <span class="text-muted fs-6">/ Raccoons</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="mainNav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="https://i.pinimg.com/originals/ff/ea/f8/ffeaf8415aaf13e123d360fb736e4b8b.jpg">Abrigos</a></li>
+          <li class="nav-item"><a class="nav-link" href="https://i.pinimg.com/originals/ff/ea/f8/ffeaf8415aaf13e123d360fb736e4b8b.jpg">Camisas</a></li>
+          <li class="nav-item"><a class="nav-link" href="https://i.pinimg.com/originals/ff/ea/f8/ffeaf8415aaf13e123d360fb736e4b8b.jpg">Vestidos</a></li>
+          <li class="nav-item"><a class="btn btn-dark btn-sm ms-lg-2" href="https://i.pinimg.com/originals/ff/ea/f8/ffeaf8415aaf13e123d360fb736e4b8b.jpg">Mi cuenta</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-5">
+    <div class="row g-4">
+      <section class="col-12 col-md-8">
+        <div class="hero p-5 mb-4">
+          <div class="row align-items-center g-4">
+            <div class="col-12 col-lg-7">
+              <h1 class="display-6 fw-bold mb-2">Moda para Mapaches con actitud</h1>
+              <p class="text-secondary mb-4">
+                Chaquetas suaves, camisas de cuadros y trajes mini. Todo pensado para patas inquietas y colas esponjosas.
+              </p>
+              <div class="d-flex gap-2">
+                <a class="btn btn-berry" href="https://i.pinimg.com/originals/ff/ea/f8/ffeaf8415aaf13e123d360fb736e4b8b.jpg">Novedades</a>
+                <a class="btn btn-outline-dark" href="https://i.pinimg.com/originals/ff/ea/f8/ffeaf8415aaf13e123d360fb736e4b8b.jpg">Ofertas</a>
+              </div>
+            </div>
+            <div class="col-12 col-lg-5">
+              <img class="img-fluid rounded" alt="Mapache con abrigo teddy" src="8rcoon.png" />
+            </div>
+          </div>
+        </div>
+
+        <h2 class="h4 fw-bold mb-3">Productos destacados</h2>
+        <div class="row g-4">
+          <div class="col-12 col-sm-6 col-md-3">
+            <article class="card h-100">
+              <img src="1racoon.png" alt="Abrigo teddy para mapache" />
+              <div class="card-body">
+                <h3 class="h6 fw-bold mb-1">Abrigo Teddy</h3>
+                <p class="small text-secondary mb-3">Ultra suave, orejitas incluidas.</p>
+                <div class="d-grid"><button class="btn btn-mint">Añadir al carrito</button></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-3">
+            <article class="card h-100">
+              <img src="3racoon.png" alt="Suéter calentito para mapache" />
+              <div class="card-body">
+                <h3 class="h6 fw-bold mb-1">Suéter Nórdico</h3>
+                <p class="small text-secondary mb-3">Tejido calentito para siestas largas.</p>
+                <div class="d-grid"><button class="btn btn-berry">Añadir al carrito</button></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-3">
+            <article class="card h-100">
+              <img src="2racoon.png" alt="Camisa de cuadros para mapache" />
+              <div class="card-body">
+                <h3 class="h6 fw-bold mb-1">Camisa de Cuadros</h3>
+                <p class="small text-secondary mb-3">Clasica, portatil y lavable.</p>
+                <div class="d-grid"><button class="btn btn-outline-dark">Añadir al carrito</button></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-3">
+            <article class="card h-100">
+              <img src="4racoon.png" alt="Smoking mini para mapache" />
+              <div class="card-body">
+                <h3 class="h6 fw-bold mb-1">Mini Smoking</h3>
+                <p class="small text-secondary mb-3">Para eventos muy importantes.</p>
+                <div class="d-grid"><button class="btn btn-dark">Añadir al carrito</button></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      
+
+      <aside class="col-12 col-md-4">
+        <div class="card mb-4">
+          <div class="card-body">
+            <h3 class="h6 fw-bold mb-2">Pack “Trozos de Basura”</h3>
+            <p class="small text-secondary mb-3">chaqueta + camisa + juguetito — <strong>15% OFF</strong>.</p>
+            <a class="btn btn-outline-dark btn-sm" href="https://i.pinimg.com/originals/ff/ea/f8/ffeaf8415aaf13e123d360fb736e4b8b.jpg">Ver promo</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-body">
+            <h3 class="h6 fw-bold mb-2">¿Por que UrbanStyle Raccoons?</h3>
+            <ul class="small text-secondary mb-0">
+              <li>Telas resistentes a travesuras nocturnas.</li>
+              <li>Tallas para bebes y señores mapaches.</li>
+              <li>Pagos seguros. Envíos a todo el pais.</li>
+            </ul>
+          </div>
+        </div>
+        
+         <div class="card mt-4">
+             <img src="itisi.png" class="card-img-top" alt="CEO Mapache Itisi" style="object-fit:cover; height: 360px; border-top-left-radius:1rem; border-top-right-radius:1rem;">
+            <div class="card-body text-center">
+            <h3 class="h6 fw-bold mb-2">Conoce a nuestro CEO</h3>
+             <p class="small text-secondary mb-3">
+               <li>it is i</li> 
+               
+            </p>
+              <a href="https://i.pinimg.com/originals/ff/ea/f8/ffeaf8415aaf13e123d360fb736e4b8b.jpg" class="btn btn-berry btn-sm">Ver biografía</a>
+          </div>
+        </div>
+
+      </aside>
+      
+    </div>
+  </main>
+
+  <footer class="py-4 mt-5">
+    <div class="container">
+      <div class="row g-3 align-items-center">
+        <div class="col-12 col-md-8">
+          <p class="mb-0 small"> 2025 UrbanStyle Raccoons. Hecho con Bootstrap 5: de mapaches para mapaches.</p>
+        </div>
+        <div class="col-12 col-md-4 text-md-end">
+          <a class="link-light small me-3" href="https://www.instagram.com/racoon_memes_daily">Instagram</a>
+          <a class="link-light small me-3" href="https://www.tiktok.com/@blackshark12217/video/7514044133900569886?q=racoons%20being%20cute&t=1761370597899">TikTok</a>
+          <a class="link-light small" href="https://www.facebook.com/MapachesBonitosyGorditos">Facebook</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- parte de la sorpresita, digo, it is i -->
+  <div class="cursor-gif" id="raccoonCursor" aria-hidden="true">
+    <img src="raccoon-roll.gif" alt="">
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+ <script>
+(function(){
+  const el = document.getElementById('raccoonCursor');
+  if(!el) return;
+
+  window.addEventListener('mousemove', (e)=>{
+    const offsetX = 30;  
+    const offsetY = 25;  
+    el.style.left = (e.clientX + offsetX) + 'px';
+    el.style.top  = (e.clientY + offsetY) + 'px';
+  });
+
+  window.addEventListener('mouseleave', ()=>{ el.style.display = 'none'; });
+  window.addEventListener('mouseenter', ()=>{ el.style.display = ''; });
+})();
+</script>
+
+</body>
+</html>
+  <!-- oh no hay un mapache que esta reemplazando todos mis enlaces por una foto de el que dice "it is i" puede ser que este siendo sarcastico y me quiere robar mi pagina web cuidado -->
+   
